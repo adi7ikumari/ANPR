@@ -1,4 +1,4 @@
-# ANPR: Automatic Number Plate Recognition Pipeline by AArsee, Aditi,Vedika,Awantika
+# ANPR: Automatic Number Plate Recognition Pipeline
 
 End-to-end ANPR for video files using YOLOv8 + SORT + PaddleOCR, tuned for Indian license plate formats.
 
